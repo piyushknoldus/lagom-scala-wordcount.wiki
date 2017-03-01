@@ -8,7 +8,7 @@
 
 
 
-**# Getting The Project**
+**# Cloning The Project**
 
 ***
 
@@ -39,20 +39,6 @@ Service gateway is running at http://localhost:9000
 Service consumer-impl listening for HTTP on 0:0:0:0:0:0:0:0:63081
 
 Service producer-impl listening for HTTP on 0:0:0:0:0:0:0:0:57211
-
-**5) Command to start the single project**
-
-**Open Terminal And Type -**
-
-sbt lagomServiceLocatorStart {module-name}-impl/run
-
-**example:** $ project-root> sbt lagomServiceLocatorStart producer-impl/run
-
-**Open Another Terminal And Start Second Lagom Service -**
-
-$ sbt {module-name}-impl/run
-
-**example:** $ project-root> sbt consumer-impl/run
 
 For Json Format Refer below Link : - 
 
