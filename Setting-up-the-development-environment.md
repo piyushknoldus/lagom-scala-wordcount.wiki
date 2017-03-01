@@ -19,10 +19,11 @@ git clone git@github.com:piyushknoldus/lagom-scala-wordcount.git
 
 **2) Steps to setup Kafka**
 
-
+[Kafka](https://github.com/piyushknoldus/lagom-scala-wordcount/wiki/Setting-up-Kafka)
 
 **3) Steps to setup Cassandra**
 
+[Cassandra](https://github.com/piyushknoldus/lagom-scala-wordcount/wiki/Setting-up-Cassandra)
 
 
 **4) Command to start all project**
