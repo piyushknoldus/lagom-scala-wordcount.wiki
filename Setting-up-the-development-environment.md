@@ -14,7 +14,12 @@
 
 **1) To clone the project follow the command**
 
-git clone git@github.com:piyushknoldus/lagom-scala-wordcount.git
+* git clone git@github.com:piyushknoldus/lagom-scala-wordcount.git
+
+* cd lagom-scala-wordcount/
+
+* sbt clean compile
+
 
 
 **2) Steps to setup Kafka**
