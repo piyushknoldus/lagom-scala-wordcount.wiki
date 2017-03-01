@@ -42,7 +42,7 @@ Service producer-impl listening for HTTP on 0:0:0:0:0:0:0:0:57211
 
 For Json Format Refer below Link : - 
 
-https://github.com/piyushknoldus/lagom-scala-wordcount/wiki/Json-Formats-for-different-Rest-services
+[Here](https://github.com/piyushknoldus/lagom-scala-wordcount/wiki/Json-Formats-for-different-Rest-services)
 
 For Running Project Screen Shot Refer Below Link : - 
 
