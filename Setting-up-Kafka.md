@@ -2,6 +2,12 @@
 
 kafka_2.11-0.10.0.1  [From Here](https://www.apache.org/dyn/closer.cgi?path=/kafka/0.10.0.1/kafka_2.11-0.10.0.1.tgz)
 
+Once downloaded, you need to extract the file using this command:
+
+tar -xzvf kafka_2.11-0.10.0.1.tgz
+
+cd kafka_2.11-0.10.0.1/bin
+
 **2) Start zoo keeper**
 
 sudo ./zookeeper-server-start.sh /Path-To-Config-Folder/zookeeper.properties
