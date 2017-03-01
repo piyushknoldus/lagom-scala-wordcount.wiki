@@ -36,14 +36,9 @@ Service locator is running at http://localhost:8000
 
 Service gateway is running at http://localhost:9000
 
-Service helloworld-consumer-impl listening for HTTP on 0:0:0:0:0:0:0:0:53110
+Service consumer-impl listening for HTTP on 0:0:0:0:0:0:0:0:63081
 
-Service helloworld-producer-impl listening for HTTP on 0:0:0:0:0:0:0:0:50798
-
-Service twitter-consumer-impl listening for HTTP on 0:0:0:0:0:0:0:0:57411
-
-Service twitter-producer-impl listening for HTTP on 0:0:0:0:0:0:0:0:62881
-
+Service producer-impl listening for HTTP on 0:0:0:0:0:0:0:0:57211
 
 **5) Command to start the single project**
 
@@ -51,17 +46,17 @@ Service twitter-producer-impl listening for HTTP on 0:0:0:0:0:0:0:0:62881
 
 sbt lagomServiceLocatorStart {module-name}-impl/run
 
-**example:** $ project-root> sbt lagomServiceLocatorStart helloworld-producer-impl/run
+**example:** $ project-root> sbt lagomServiceLocatorStart producer-impl/run
 
 **Open Another Terminal And Start Second Lagom Service -**
 
 $ sbt {module-name}-impl/run
 
-**example:** $ project-root> sbt helloworld-consumer-impl/run
+**example:** $ project-root> sbt consumer-impl/run
 
 For Json Format Refer below Link : - 
 
-
+https://github.com/piyushknoldus/lagom-scala-wordcount/wiki/Json-Formats-for-different-Rest-services
 
 For Running Project Screen Shot Refer Below Link : - 
 
